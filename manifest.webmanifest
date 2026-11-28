@@ -1,0 +1,8 @@
+{
+  "name": "História em Construção",
+  "short_name": "História",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fcf9fa",
+  "theme_color": "#f8e8ef"
+}
